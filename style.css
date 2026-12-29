@@ -1,0 +1,35 @@
+h1{
+    color:rgb(45, 36, 36);
+    height:40px;
+    width: 1000px
+    font-style:italic;
+    font-size:75px;
+    font-weight:bold;
+    display:flex;
+    justify-content: center;
+}
+p{
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+}
+form{
+    
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top: 30px;
+    size: 40px;
+    gap: 10px;
+}
+input{
+    border-color:black;
+    height: 40px;
+    width: 300px;  
+
+}
+button{
+    border-color:black;
+    height: 40px;
+    width: 100px;
+}
