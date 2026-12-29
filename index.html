@@ -4,20 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TO-DOList</title>
-    <link rel="stylesheet" href="style.css">      <!-- Link to the CSS file -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div id="particles-js"></div>
+
     <main> 
         <div id="FlexContainer">
-        <h1> TO-DO List </h1>    <!-- h1 gives in capital letters -->
-        <p> Plan. Organize.Get things Done </p>
-    </div>
+            <h1>TO-DO List</h1>
+            <p>Plan. Organize. Get things Done</p>
+        </div>
     </main>
+    
    
     <form>
-         <input type="text" placeholder="Enter Task" id="1">
-        <button type="submit">Add Task</button>
+        <input type="text" placeholder="Enter Task" id="1">
+       <button type="button" id="addBtn">Add Task</button>
+        </styl>
+      
     </form>
+
+    <div id="taskContainer"></div>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"> </script>
     
 </body>
 </html>

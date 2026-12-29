@@ -1,15 +1,33 @@
+/* Setting a background image for the entire page with specific properties to ensure it looks good across different screen sizes and maintains its position while scrolling.*/
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif; /* Keep whatever font you already have */
+  
+  /* Add these 5 background properties: */
+  background-image: url('background.jpg'); /* Replace with your image filename or URL */
+  background-size: cover;                  /* Makes image cover the full screen */
+  background-position: center;             /* Centers the image */
+  background-repeat: no-repeat;            /* Prevents the image from tiling */
+  background-attachment: fixed;            /* Keeps image fixed while scrolling */
+}
+
 h1{
-    color:rgb(45, 36, 36);
-    height:40px;
-    width: 1000px
+    color:rgb(210 182 216);
+    height: 100px;
+    width: auto;
+    border:0px solid blueviolet;
     font-style:italic;
-    font-size:75px;
+    font-size: 95px;
     font-weight:bold;
     display:flex;
-    justify-content: center;
+   justify-content: center;
 }
 p{
     font-size: 20px;
+    position:relative;
+     color: #fb8b8b;
+    bottom:35px;
     display: flex;
     justify-content: center;
 }
@@ -22,14 +40,68 @@ form{
     size: 40px;
     gap: 10px;
 }
-input{
-    border-color:black;
+input[type="text"]{ 
     height: 40px;
+    background-color: #000000;
+    border:20px solid #582019;
+    position:relative;
+    bottom: 2px;
     width: 300px;  
+    color: #ffffff !important;
+   input[type="text"]::placeholder {
+   color: #cccccc;
+}
 
 }
 button{
-    border-color:black;
     height: 40px;
+    position:relative;
+    bottom: 2px;
     width: 100px;
+    
 }
+.task-box {
+   display: flex;
+   align-items: center;
+    position:relative;
+    left:100px;
+   gap: 10px;
+    height:0px;
+   width: 75%;
+   border: 3px solid #ab5d5d;
+   padding: 30px;
+   margin-top: 10px;
+   border-radius: 100px;
+}
+
+.task-box span {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    font-size: 30px;
+    color:#8d670bb0;
+   flex: 1; /* Pushes the Delete button to the far right */
+}
+
+.completed {
+  text-decoration: blink;
+  color: #9239be;
+}
+
+.delete-btn {
+   background-color: #582020;
+  color: #ffffffd1;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#particles-js {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #161808; /* dark green/black from your screenshot */
+  z-index: -1;               /* keeps it behind your To-Do app */
+}
+
+
